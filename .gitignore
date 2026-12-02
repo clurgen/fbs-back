@@ -5,4 +5,5 @@ dev.env
 
 dist
 src/images/articles
-src/images/inscriptionproduction.env
+src/images/inscription
+production.env

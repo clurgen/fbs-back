@@ -14,7 +14,6 @@ import { SessionRequest } from "supertokens-node/framework/express";
 let { Google } = ThirdPartyEmailPassword;
 dotenv.config();
 
-console.log(process.env);
 supertokens.init({
   framework: "express",
   supertokens: {
